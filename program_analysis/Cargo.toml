@@ -1,0 +1,22 @@
+[package]
+name = "zkscope-program-analysis"
+version = "0.8.2"
+edition = "2021"
+rust-version = "1.65"
+license = "LGPL-3.0-only"
+authors = ["ZKScope authors"]
+description = "Support crate for the ZKScope static analyzer"
+repository = "https://github.com/zkflow/zkscope"
+
+[dependencies]
+anyhow = "1.0"
+log = "0.4"
+num-bigint-dig = "0.8"
+num-traits = "0.2"
+thiserror = "1.0"
+parser = { package = "zkscope-parser", version = "2.2.0", path = "../parser" }
+program_structure = { package = "zkscope-program-structure", version = "2.1.4", path = "../program_structure" }
+
+[dev-dependencies]
+parser = { package = "zkscope-parser", version = "2.2.0", path = "../parser" }
+program_structure = { package = "zkscope-program-structure", version = "2.1.4", path = "../program_structure" }

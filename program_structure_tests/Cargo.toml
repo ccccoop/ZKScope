@@ -1,0 +1,13 @@
+[package]
+name = "zkscope-program-structure-tests"
+version = "0.8.0"
+edition = "2021"
+rust-version = "1.65"
+
+[dependencies]
+parser = { package = "zkscope-parser", version = "2.2.0", path = "../parser" }
+program_structure = { package = "zkscope-program-structure", version = "2.1.4", path = "../program_structure" }
+
+[dev-dependencies]
+parser = { package = "zkscope-parser", version = "2.2.0", path = "../parser" }
+program_structure = { package = "zkscope-program-structure", version = "2.1.4", path = "../program_structure" }

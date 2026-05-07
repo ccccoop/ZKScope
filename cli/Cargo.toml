@@ -1,0 +1,23 @@
+[package]
+name = "zkscope"
+version = "0.9.0"
+edition = "2021"
+rust-version = "1.65"
+license = "LGPL-3.0-only"
+authors = ["ZKScope authors"]
+readme = "../README.md"
+description = "A static analyzer and linter for the Circom zero-knowledge DSL"
+keywords = ["cryptography", "static-analysis", "zero-knowledge", "circom"]
+repository = "https://github.com/zkflow/zkscope"
+
+[dependencies]
+anyhow = "1.0"
+atty = "0.2"
+clap = { version = "4.5", features = ["derive"] }
+log = "0.4"
+parser = { package = "zkscope-parser", version = "2.2.0", path = "../parser" }
+pretty_env_logger = "0.5"
+program_analysis = { package = "zkscope-program-analysis", version = "0.8.2", path = "../program_analysis" }
+program_structure = { package = "zkscope-program-structure", version = "2.1.4", path = "../program_structure" }
+serde_json = "1.0"
+termcolor = "1.1"
